@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+temp_audio.wav
+meeting_notes.pdf
+.DS_Store
+
+
